@@ -1,2 +1,2 @@
 # Welcome to the Bluetube-downloader wiki!
-BHere you can download videos
+Here you can download videos
